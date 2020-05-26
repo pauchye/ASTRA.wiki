@@ -22,8 +22,8 @@
   10. description - textarea
   11. bonus - Perceived Exertion 
   12. bonus - Privacy control 
-* - bonus (after the course) - Activities can be saved from a file
-* - bonus (after the course) - Mobile sync 
+*  bonus (after the course) - Activities can be saved from a file
+*  bonus (after the course) - Mobile sync 
 ### Workout Feed
 * User is redirected to the workout index page when signed in
 ### Workout Stats/Totals
