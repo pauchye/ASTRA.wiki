@@ -49,8 +49,9 @@ workouts
 | gear | integer |  not null | //bonus
 | tags | integer |  not null | // ??? 
 | description  | text |   |
-| perceived exertion | integer |  not null |
-| privacy control | integer |  not null | //bonus
-| type | string |   not null |
+| perceived exertion | string |  included: |//bonus
+| privacy control | string |  included: | //bonus
 | created_at | datetime|   not null |
 | updated_at | datetime |   not null |
+* index on user id
+* index on gear
