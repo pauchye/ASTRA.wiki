@@ -20,10 +20,10 @@
   8. gear - user's gear (based on sport)
   9. tags - (based on sport) - revisit reddit 
   10. description - textarea
-  11. Perceived Exertion - (need to look into it)
-  12. Privacy control - (bonus?) (need to look into it)
-* - bonus - Activities can be saved from a file
-* - bonus - bonus - Mobile sync (after the course)
+_  11. Perceived Exertion - (need to look into it)_
+  _12. Privacy control - (bonus?) (need to look into it)_
+_* - bonus - Activities can be saved from a file_
+_* - bonus - bonus - Mobile sync (after the course)_
 ### Workout Feed
 * User is redirected to the workout index page when signed in
 ### Workout Stats/Totals
