@@ -28,7 +28,7 @@ routes
 | distance | string |  not null |
 | estimated duration | integer |  not null |
 | elevation | integer |  not null |
-| url | string |   not null |
+| route_data | string |   not null |
 | created_at | datetime|   not null |
 | updated_at | datetime |   not null |
 * index on user id
@@ -38,9 +38,10 @@ workouts
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
 | user id |    integer |  not null, foreign key|
+| route id |    integer |  not null, foreign key|
 | distance  | integer|   not null |
-| duration | integer |   |
-| elevation | integer |  included:  run, ride | 
+| duration | integer |  not null |
+| elevation | integer |   | 
 | sport | string |  included: run, bike | 
 | date | string |  not null |
 | time | string|  not null |
@@ -53,5 +54,5 @@ workouts
 | privacy control | string |  included: | //bonus
 | created_at | datetime|   not null |
 | updated_at | datetime |   not null |
-* index on user id
+* index on user id, route id
 * index on gear
