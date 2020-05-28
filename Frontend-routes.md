@@ -1,9 +1,9 @@
 ### Our components are organized as follows:
 
 * Root
-*  App
-*  NavBar
-*  Main
+* * App
+* * * NavBar
+* * * Main
 
 ### The following routes, defined in App, will render components between in Main.
 
