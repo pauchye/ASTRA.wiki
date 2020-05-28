@@ -26,4 +26,16 @@
 * * * NewRoutesForm (map, sidebar, header, footer)
 * `/routes/:routeId/edit`:
 * * * EditRoutesForm (map, sidebar, header, footer)
+* `/workouts`:
+* * ActivitiesListIndex (with link to ActivityDetails)
+* * Search container (mb bonus)
+* `/workouts/workoutId`:
+* * ActivityDetailsComponent
+* * * ActivityDetailsStats _(container for activity stats)_
+* * * ActivityMap _(container to show route if any)_
+* * * ActivityGraph _(container to show graph)_
+* `/workouts/new`:
+* * NewWorkoutForm
+* `/workouts/workoutId/new`:
+* * NewWorkoutForm
 
