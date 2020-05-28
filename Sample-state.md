@@ -49,10 +49,10 @@ entities: {
  ui: {
      loading: true/false
    },
-   errors: {
+ errors: {
      login: ["Incorrect username/password"],
      workout: ["Title cannot be blank"],
    },
-   session: { currentUserId: 1 }
+ session: { currentUserId: 1 }
  }
 ```
