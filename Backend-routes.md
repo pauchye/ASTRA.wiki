@@ -8,7 +8,8 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 ### routes
-* GET /api/users/:user_id/routes - returns all user's routes   _(Rich, please check)_
+* GET /api/routes - returns all routes
+* GET /api/users/:user_id/routes - returns all user's routes   
 * GET /api/routes/:id - shows a single route
 * POST /api/routes - creates a route
 * PATCH /api/routes/:id - edit a route
