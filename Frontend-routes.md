@@ -36,6 +36,6 @@
     * ActivityGraph _(container to show graph)_
 * `/workouts/new`:
   * NewWorkoutForm
-* `/workouts/workoutId/new`:
-  * NewWorkoutForm
+* `/workouts/workoutId/edit`:
+  * EditWorkoutForm
 
