@@ -15,7 +15,7 @@
 * PATCH /api/routes/:id - edit a route
 * DELETE /api/routes/:id - remove a route
 ### workouts
-* GET /api/workouts - returns all workouts filtered by user (algorithm as a bonus) and sorted by date 
+* GET /api/users/:user_id/workouts - returns all workouts filtered by user (algorithm as a bonus) and sorted by date 
 * GET /api/workouts/:id - shows a single workout
 * POST /api/workouts - creates a route
 * PATCH /api/workouts/:id - edit a route
