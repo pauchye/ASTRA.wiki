@@ -10,7 +10,7 @@
 * `/`: Splash
 * `/login`: SessionForm
 * `/signup`: SessionForm
-* `/feed`: 
+* `/dashboard`: 
   * ActivitiesIndex
     * ActivitiesIndexItem
   * UserPreview _(container with user's profile info)_
